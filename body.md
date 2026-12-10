@@ -35,49 +35,49 @@ Candidates are drawn from the [usable-fonts](https://github.com/menozero/usable-
 <details>
 <summary><strong>Home</strong></summary>
 
-![Home across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/home.jpg)
+![Home across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/home.png)
 
 </details>
 
 <details>
 <summary><strong>Visual deck storage</strong></summary>
 
-![Visual deck storage across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/visual-deck-storage.jpg)
+![Visual deck storage across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/visual-deck-storage.png)
 
 </details>
 
 <details>
 <summary><strong>Lobby / room, game selector visible</strong></summary>
 
-![Lobby/room across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/lobby-room.jpg)
+![Lobby/room across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/lobby-room.png)
 
 </details>
 
 <details>
 <summary><strong>In-game</strong></summary>
 
-![In-game across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/in-game.jpg)
+![In-game across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/in-game.png)
 
 </details>
 
 <details>
 <summary><strong>Settings</strong></summary>
 
-![Settings across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/settings.jpg)
+![Settings across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/settings.png)
 
 </details>
 
 <details>
 <summary><strong>Settings — Appearance</strong></summary>
 
-![Settings appearance across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/settings-appearance.jpg)
+![Settings appearance across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/settings-appearance.png)
 
 </details>
 
 <details>
 <summary><strong>In-game — play area</strong></summary>
 
-![In-game play area across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/in-game-board.jpg)
+![In-game play area across all 13 families](https://raw.githubusercontent.com/BruebachL/Cockatrice/font-comparison-assets/font-comparison/sheets/in-game-board.png)
 
 </details>
 
